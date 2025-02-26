@@ -1,1 +1,1 @@
-pictures of wireframe coming soon
+https://docs.google.com/document/d/1_ZoU7f_ffkgK0kr6i7IdZjXN8_NeM-uTiU-Tk3lkofQ/edit?tab=t.0 
