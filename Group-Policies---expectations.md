@@ -3,6 +3,9 @@ Reply to the discord within an hour
 Read the discord at least once a day, even when not pinged 
 Use 420 discord for information, questions, etc with relevant information
 
+Team Agenda: 
+Post the updated agenda by Wednesday morning before the initial meeting, get feedback for adding tasks to the agenda
+
 @ policies:
 When there is questions that may require the professor, everyone's input
 A pivotal decision
